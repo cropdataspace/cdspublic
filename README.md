@@ -1,4 +1,4 @@
-# Identidades descentralizadas y credenciales verificables
+# Conceptos básicos en CropDataSpace
 
 Este repositorio contiene documentación introductoria sobre dos conceptos clave del proyecto CropDataSpace:
 
